@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="10.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="namenik.MorseController">
+    <MenuBar VBox.vgrow="NEVER">
+        <Menu text="File">
+            <MenuItem onAction="#loadDecoder" text="Load Decoder" />
+            <MenuItem onAction="#loadMessage" text="Load Message" />
+            <MenuItem onAction="#exitApplication" text="Exit" />
+        </Menu>
+        <Menu text="Edit">
+            <MenuItem onAction="#clearText" text="Clear" />
+        </Menu>
+        <Menu text="Help">
+            <MenuItem text="About" />
+        </Menu>
+    </MenuBar>
+    <TextArea fx:id="inputArea" prefHeight="200" VBox.vgrow="ALWAYS" />
+    <Separator />
+    <TextArea fx:id="outputArea" prefHeight="200" VBox.vgrow="ALWAYS" />
+</VBox>
